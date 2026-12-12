@@ -1,12 +1,17 @@
-- 👋 Hi, I’m @ZhangFengshun.
-- 👀 I’m interested in fluid mechanics and machine learning.
-- 🌱 I’m currently learning turbulence.
-- 📫 How to reach me zhangfengshun21@mails.ucas.ac.cn
-- Affiliation
-  > Lab for Nonlinear Mechanics, Institute of Mechanics
-  > Chinese Academy of Sciences, Beijing, 100190, China
-- [ResearchGate](https://www.researchgate.net/profile/Fengshun-Zhang-2?ev=hdr_xprf)
-<!---
-ZhangFengshun/ZhangFengshun is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Fengshun Zhang
+
+I work on continual learning for turbulence modeling and differentiable computational fluid dynamics (CFD). I am affiliated with the **Lab for Nonlinear Mechanics, Institute of Mechanics, Chinese Academy of Sciences**, in Beijing, China.
+
+## Research interests
+
+- **Continual learning for turbulence modeling** — My goal is to build a unified turbulence model that can learn from new flow configurations while retaining what it has learned from previous ones.
+- **Differentiable CFD** — I use automatic differentiation through numerical solvers for sensitivity analysis and model training.
+
+## Public projects
+
+- **dsh-remote-ssh** — A browser-based remote development plugin for DSH with SSH connections, a file explorer, and an integrated terminal. [Repository](https://github.com/ZhangFengshun/dsh-remote-ssh)
+- **SmartKey** — An Android keyboard with offline Chinese Pinyin input and AI-assisted replies. [Repository](https://github.com/ZhangFengshun/SmartKey)
+
+## Contact
+
+[Email](mailto:zhangfengshun21@mails.ucas.ac.cn) · [ResearchGate](https://www.researchgate.net/profile/Fengshun-Zhang-2)
