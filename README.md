@@ -2,7 +2,7 @@
 
 **[Academic homepage](https://zhangfengshun.github.io/ZhangFengshun/)**
 
-My goal is to build a **self-improving AI research agent** that autonomously develops a **unified turbulence model**. The model continually learns from new flows using differentiable CFD.
+My goal is to build a **self-improving AI research agent** that develops a **unified turbulence model** capable of continual learning across flow regimes using differentiable CFD.
 
 I am a PhD student in the **Lab for Nonlinear Mechanics** at the **Institute of Mechanics, Chinese Academy of Sciences** in Beijing, China.
 
