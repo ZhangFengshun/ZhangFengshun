@@ -2,7 +2,7 @@
 
 My goal is to build a **self-improving AI research agent** that autonomously develops a **unified turbulence model**. The model uses our differentiable CFD framework to learn continually across flow regimes.
 
-I am affiliated with the **Lab for Nonlinear Mechanics, Institute of Mechanics, Chinese Academy of Sciences** in Beijing, China.
+I am a PhD student in the **Lab for Nonlinear Mechanics** at the **Institute of Mechanics, Chinese Academy of Sciences** in Beijing, China.
 
 ## Research interests
 
