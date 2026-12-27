@@ -9,7 +9,7 @@ I am a PhD student in the **Lab for Nonlinear Mechanics** at the **Institute of 
 ## Research interests
 
 - **Continual learning for turbulence modeling** — I study how models can learn from new flow regimes while preserving accuracy on familiar flows.
-- **Differentiable CFD** — I use automatic differentiation through flow solvers to analyze sensitivities and train turbulence models.
+- **Differentiable CFD** — Differentiable CFD enables end-to-end, in situ training of turbulence models directly within the solver used for deployment, avoiding a mismatch between training and deployment environments.
 - **Recursive self-improvement** — I study how AI agents can evaluate and refine their own strategies for developing and testing turbulence models.
 
 ## Public projects
