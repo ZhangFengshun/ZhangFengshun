@@ -1,6 +1,6 @@
 # Fengshun Zhang
 
-My long-term goal is to build an **AI research agent** that autonomously improves its own research methods as it develops a **unified turbulence model** that learns continually across flow regimes.
+My goal is to build a **self-improving AI research agent** that autonomously develops a **unified turbulence model**. The model uses our differentiable CFD framework to learn continually across flow regimes.
 
 I am affiliated with the **Lab for Nonlinear Mechanics, Institute of Mechanics, Chinese Academy of Sciences** in Beijing, China.
 
