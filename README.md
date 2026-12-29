@@ -1,6 +1,6 @@
 # Fengshun Zhang
 
-**[Academic homepage](https://zhangfengshun.github.io/ZhangFengshun/)**
+**[Academic homepage](https://zhangfengshun.github.io/ZhangFengshun/)** · **[Google Scholar](https://scholar.google.com/citations?user=b3rdDeQAAAAJ&hl=zh-CN)**
 
 My goal is to build a **self-improving AI research agent** that develops a **unified turbulence model** capable of continual learning across flow regimes using differentiable CFD.
 
